@@ -1,4 +1,7 @@
-# Paint Application
+# tkinter-Paint-Application
+**Name:** Nash Niño Paul N. Iguiz
+**Section:** BS-INFOTECH SE-3A
+
 
 A desktop Paint Application built with Python, Tkinter and Pillow. The original structure
 (numbered sections, peach palette, helper `make_button`, Pillow image behind the canvas) is kept.
